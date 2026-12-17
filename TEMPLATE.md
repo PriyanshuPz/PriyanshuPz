@@ -10,11 +10,11 @@ Since then, I have pushed **{{ COMMITS }}** commits, opened **{{ ISSUES }}** iss
 
 <!--START_SECTION:activity-->
 
-1. ❗ Opened issue [#35](https://github.com/P8labs/sangeet/issues/35) in [P8labs/sangeet](https://github.com/P8labs/sangeet)
-2. 🗣 Commented on [#2](https://github.com/P8labs/tsbin-mail/issues/2#issuecomment-5472836267) in [P8labs/tsbin-mail](https://github.com/P8labs/tsbin-mail)
-3. 🔒 Closed issue [#7](https://github.com/P8labs/dockless/issues/7) in [P8labs/dockless](https://github.com/P8labs/dockless)
-4. 🔒 Closed issue [#112](https://github.com/vkop007/GDriveDatabase/issues/112) in [vkop007/GDriveDatabase](https://github.com/vkop007/GDriveDatabase)
-5. 🔒 Closed issue [#2](https://github.com/P8labs/openflag/issues/2) in [P8labs/openflag](https://github.com/P8labs/openflag)
+1. 🎉 Merged PR [#2](https://github.com/PriyanshuPz/peehole/pull/2) in [PriyanshuPz/peehole](https://github.com/PriyanshuPz/peehole)
+2. ℹ️ Assigned PR [#2](https://github.com/PriyanshuPz/peehole/pull/2) in [PriyanshuPz/peehole](https://github.com/PriyanshuPz/peehole)
+3. 💪 Opened PR [#2](https://github.com/PriyanshuPz/peehole/pull/2) in [PriyanshuPz/peehole](https://github.com/PriyanshuPz/peehole)
+4. 🎉 Merged PR [#1](https://github.com/PriyanshuPz/peehole/pull/1) in [PriyanshuPz/peehole](https://github.com/PriyanshuPz/peehole)
+5. ℹ️ Labeled PR [#1](https://github.com/PriyanshuPz/peehole/pull/1) in [PriyanshuPz/peehole](https://github.com/PriyanshuPz/peehole)
 <!--END_SECTION:activity-->
 
 #### GitHub Stats
