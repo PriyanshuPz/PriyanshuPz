@@ -4,17 +4,17 @@ I joined GitHub **4** years ago. And like understanding how systems really work 
 
 I operates and maintain [**P8labs**](https://p8labs.in) and all it's products. It is a place where I make projects for real world problems and help businesses to by building custom solutions. If it sound relatable contact to join the mission!.
 
-Since then, I have pushed **2432** commits, opened **268** issues, submitted **387** pull requests, received **12** stars across **57** personal projects and contributed to **40** public repositories.
+Since then, I have pushed **2436** commits, opened **268** issues, submitted **388** pull requests, received **12** stars across **57** personal projects and contributed to **40** public repositories.
 
 #### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
 
-1. 🎉 Merged PR [#5](https://github.com/PriyanshuPz/peehole/pull/5) in [PriyanshuPz/peehole](https://github.com/PriyanshuPz/peehole)
-2. ℹ️ Labeled PR [#5](https://github.com/PriyanshuPz/peehole/pull/5) in [PriyanshuPz/peehole](https://github.com/PriyanshuPz/peehole)
-3. 💪 Opened PR [#5](https://github.com/PriyanshuPz/peehole/pull/5) in [PriyanshuPz/peehole](https://github.com/PriyanshuPz/peehole)
-4. ℹ️ Assigned PR [#5](https://github.com/PriyanshuPz/peehole/pull/5) in [PriyanshuPz/peehole](https://github.com/PriyanshuPz/peehole)
-5. 🔒 Closed issue [#3](https://github.com/PriyanshuPz/peehole/issues/3) in [PriyanshuPz/peehole](https://github.com/PriyanshuPz/peehole)
+1. ❌ Closed PR [#11](https://github.com/PriyanshuPz/peehole/pull/11) in [PriyanshuPz/peehole](https://github.com/PriyanshuPz/peehole)
+2. 🎉 Merged PR [#14](https://github.com/PriyanshuPz/peehole/pull/14) in [PriyanshuPz/peehole](https://github.com/PriyanshuPz/peehole)
+3. 💪 Opened PR [#14](https://github.com/PriyanshuPz/peehole/pull/14) in [PriyanshuPz/peehole](https://github.com/PriyanshuPz/peehole)
+4. ℹ️ Assigned PR [#14](https://github.com/PriyanshuPz/peehole/pull/14) in [PriyanshuPz/peehole](https://github.com/PriyanshuPz/peehole)
+5. ❌ Closed PR [#12](https://github.com/PriyanshuPz/peehole/pull/12) in [PriyanshuPz/peehole](https://github.com/PriyanshuPz/peehole)
 <!--END_SECTION:activity-->
 
 #### GitHub Stats
