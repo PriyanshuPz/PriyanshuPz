@@ -10,11 +10,11 @@ Since then, I have pushed **{{ COMMITS }}** commits, opened **{{ ISSUES }}** iss
 
 <!--START_SECTION:activity-->
 
-1. 🎉 Merged PR [#5](https://github.com/PriyanshuPz/peehole/pull/5) in [PriyanshuPz/peehole](https://github.com/PriyanshuPz/peehole)
-2. ℹ️ Labeled PR [#5](https://github.com/PriyanshuPz/peehole/pull/5) in [PriyanshuPz/peehole](https://github.com/PriyanshuPz/peehole)
-3. 💪 Opened PR [#5](https://github.com/PriyanshuPz/peehole/pull/5) in [PriyanshuPz/peehole](https://github.com/PriyanshuPz/peehole)
-4. ℹ️ Assigned PR [#5](https://github.com/PriyanshuPz/peehole/pull/5) in [PriyanshuPz/peehole](https://github.com/PriyanshuPz/peehole)
-5. 🔒 Closed issue [#3](https://github.com/PriyanshuPz/peehole/issues/3) in [PriyanshuPz/peehole](https://github.com/PriyanshuPz/peehole)
+1. ❌ Closed PR [#11](https://github.com/PriyanshuPz/peehole/pull/11) in [PriyanshuPz/peehole](https://github.com/PriyanshuPz/peehole)
+2. 🎉 Merged PR [#14](https://github.com/PriyanshuPz/peehole/pull/14) in [PriyanshuPz/peehole](https://github.com/PriyanshuPz/peehole)
+3. 💪 Opened PR [#14](https://github.com/PriyanshuPz/peehole/pull/14) in [PriyanshuPz/peehole](https://github.com/PriyanshuPz/peehole)
+4. ℹ️ Assigned PR [#14](https://github.com/PriyanshuPz/peehole/pull/14) in [PriyanshuPz/peehole](https://github.com/PriyanshuPz/peehole)
+5. ❌ Closed PR [#12](https://github.com/PriyanshuPz/peehole/pull/12) in [PriyanshuPz/peehole](https://github.com/PriyanshuPz/peehole)
 <!--END_SECTION:activity-->
 
 #### GitHub Stats
