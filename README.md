@@ -4,17 +4,17 @@ I joined GitHub **4** years ago. And like understanding how systems really work 
 
 I operates and maintain [**P8labs**](https://p8labs.in) and all it's products. It is a place where I make projects for real world problems and help businesses to by building custom solutions. If it sound relatable contact to join the mission!.
 
-Since then, I have pushed **2437** commits, opened **268** issues, submitted **388** pull requests, received **12** stars across **57** personal projects and contributed to **40** public repositories.
+Since then, I have pushed **2453** commits, opened **268** issues, submitted **389** pull requests, received **12** stars across **57** personal projects and contributed to **40** public repositories.
 
 #### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
 
-1. ❌ Closed PR [#11](https://github.com/PriyanshuPz/peehole/pull/11) in [PriyanshuPz/peehole](https://github.com/PriyanshuPz/peehole)
-2. 🎉 Merged PR [#14](https://github.com/PriyanshuPz/peehole/pull/14) in [PriyanshuPz/peehole](https://github.com/PriyanshuPz/peehole)
-3. 💪 Opened PR [#14](https://github.com/PriyanshuPz/peehole/pull/14) in [PriyanshuPz/peehole](https://github.com/PriyanshuPz/peehole)
-4. ℹ️ Assigned PR [#14](https://github.com/PriyanshuPz/peehole/pull/14) in [PriyanshuPz/peehole](https://github.com/PriyanshuPz/peehole)
-5. ❌ Closed PR [#12](https://github.com/PriyanshuPz/peehole/pull/12) in [PriyanshuPz/peehole](https://github.com/PriyanshuPz/peehole)
+1. ❌ Closed PR [#9](https://github.com/PriyanshuPz/stow/pull/9) in [PriyanshuPz/stow](https://github.com/PriyanshuPz/stow)
+2. 🎉 Merged PR [#15](https://github.com/PriyanshuPz/stow/pull/15) in [PriyanshuPz/stow](https://github.com/PriyanshuPz/stow)
+3. ℹ️ Assigned PR [#15](https://github.com/PriyanshuPz/stow/pull/15) in [PriyanshuPz/stow](https://github.com/PriyanshuPz/stow)
+4. 💪 Opened PR [#15](https://github.com/PriyanshuPz/stow/pull/15) in [PriyanshuPz/stow](https://github.com/PriyanshuPz/stow)
+5. ❌ Closed PR [#11](https://github.com/PriyanshuPz/stow/pull/11) in [PriyanshuPz/stow](https://github.com/PriyanshuPz/stow)
 <!--END_SECTION:activity-->
 
 #### GitHub Stats
