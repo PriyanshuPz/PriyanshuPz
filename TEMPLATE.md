@@ -10,11 +10,11 @@ Since then, I have pushed **{{ COMMITS }}** commits, opened **{{ ISSUES }}** iss
 
 <!--START_SECTION:activity-->
 
-1. ❌ Closed PR [#11](https://github.com/PriyanshuPz/peehole/pull/11) in [PriyanshuPz/peehole](https://github.com/PriyanshuPz/peehole)
-2. 🎉 Merged PR [#14](https://github.com/PriyanshuPz/peehole/pull/14) in [PriyanshuPz/peehole](https://github.com/PriyanshuPz/peehole)
-3. 💪 Opened PR [#14](https://github.com/PriyanshuPz/peehole/pull/14) in [PriyanshuPz/peehole](https://github.com/PriyanshuPz/peehole)
-4. ℹ️ Assigned PR [#14](https://github.com/PriyanshuPz/peehole/pull/14) in [PriyanshuPz/peehole](https://github.com/PriyanshuPz/peehole)
-5. ❌ Closed PR [#12](https://github.com/PriyanshuPz/peehole/pull/12) in [PriyanshuPz/peehole](https://github.com/PriyanshuPz/peehole)
+1. ❌ Closed PR [#9](https://github.com/PriyanshuPz/stow/pull/9) in [PriyanshuPz/stow](https://github.com/PriyanshuPz/stow)
+2. 🎉 Merged PR [#15](https://github.com/PriyanshuPz/stow/pull/15) in [PriyanshuPz/stow](https://github.com/PriyanshuPz/stow)
+3. ℹ️ Assigned PR [#15](https://github.com/PriyanshuPz/stow/pull/15) in [PriyanshuPz/stow](https://github.com/PriyanshuPz/stow)
+4. 💪 Opened PR [#15](https://github.com/PriyanshuPz/stow/pull/15) in [PriyanshuPz/stow](https://github.com/PriyanshuPz/stow)
+5. ❌ Closed PR [#11](https://github.com/PriyanshuPz/stow/pull/11) in [PriyanshuPz/stow](https://github.com/PriyanshuPz/stow)
 <!--END_SECTION:activity-->
 
 #### GitHub Stats
