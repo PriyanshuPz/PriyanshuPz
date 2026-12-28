@@ -4,17 +4,17 @@ I joined GitHub **4** years ago. And like understanding how systems really work 
 
 I operates and maintain [**P8labs**](https://p8labs.in) and all it's products. It is a place where I make projects for real world problems and help businesses to by building custom solutions. If it sound relatable contact to join the mission!.
 
-Since then, I have pushed **2453** commits, opened **268** issues, submitted **389** pull requests, received **12** stars across **58** personal projects and contributed to **40** public repositories.
+Since then, I have pushed **2469** commits, opened **268** issues, submitted **391** pull requests, received **12** stars across **58** personal projects and contributed to **42** public repositories.
 
 #### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
 
-1. ❌ Closed PR [#9](https://github.com/PriyanshuPz/stow/pull/9) in [PriyanshuPz/stow](https://github.com/PriyanshuPz/stow)
-2. 🎉 Merged PR [#15](https://github.com/PriyanshuPz/stow/pull/15) in [PriyanshuPz/stow](https://github.com/PriyanshuPz/stow)
-3. ℹ️ Assigned PR [#15](https://github.com/PriyanshuPz/stow/pull/15) in [PriyanshuPz/stow](https://github.com/PriyanshuPz/stow)
-4. 💪 Opened PR [#15](https://github.com/PriyanshuPz/stow/pull/15) in [PriyanshuPz/stow](https://github.com/PriyanshuPz/stow)
-5. ❌ Closed PR [#11](https://github.com/PriyanshuPz/stow/pull/11) in [PriyanshuPz/stow](https://github.com/PriyanshuPz/stow)
+1. 🗣 Commented on [#363](https://github.com/eshanized/M31A/issues/363#issuecomment-8142841388) in [eshanized/M31A](https://github.com/eshanized/M31A)
+2. 💪 Opened PR [#375](https://github.com/eshanized/M31A/pull/375) in [eshanized/M31A](https://github.com/eshanized/M31A)
+3. ❌ Closed PR [#9](https://github.com/PriyanshuPz/stow/pull/9) in [PriyanshuPz/stow](https://github.com/PriyanshuPz/stow)
+4. 🎉 Merged PR [#15](https://github.com/PriyanshuPz/stow/pull/15) in [PriyanshuPz/stow](https://github.com/PriyanshuPz/stow)
+5. ℹ️ Assigned PR [#15](https://github.com/PriyanshuPz/stow/pull/15) in [PriyanshuPz/stow](https://github.com/PriyanshuPz/stow)
 <!--END_SECTION:activity-->
 
 #### GitHub Stats
