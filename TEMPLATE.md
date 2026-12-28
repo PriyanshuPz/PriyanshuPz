@@ -10,11 +10,11 @@ Since then, I have pushed **{{ COMMITS }}** commits, opened **{{ ISSUES }}** iss
 
 <!--START_SECTION:activity-->
 
-1. ❌ Closed PR [#9](https://github.com/PriyanshuPz/stow/pull/9) in [PriyanshuPz/stow](https://github.com/PriyanshuPz/stow)
-2. 🎉 Merged PR [#15](https://github.com/PriyanshuPz/stow/pull/15) in [PriyanshuPz/stow](https://github.com/PriyanshuPz/stow)
-3. ℹ️ Assigned PR [#15](https://github.com/PriyanshuPz/stow/pull/15) in [PriyanshuPz/stow](https://github.com/PriyanshuPz/stow)
-4. 💪 Opened PR [#15](https://github.com/PriyanshuPz/stow/pull/15) in [PriyanshuPz/stow](https://github.com/PriyanshuPz/stow)
-5. ❌ Closed PR [#11](https://github.com/PriyanshuPz/stow/pull/11) in [PriyanshuPz/stow](https://github.com/PriyanshuPz/stow)
+1. 🗣 Commented on [#363](https://github.com/eshanized/M31A/issues/363#issuecomment-8142841388) in [eshanized/M31A](https://github.com/eshanized/M31A)
+2. 💪 Opened PR [#375](https://github.com/eshanized/M31A/pull/375) in [eshanized/M31A](https://github.com/eshanized/M31A)
+3. ❌ Closed PR [#9](https://github.com/PriyanshuPz/stow/pull/9) in [PriyanshuPz/stow](https://github.com/PriyanshuPz/stow)
+4. 🎉 Merged PR [#15](https://github.com/PriyanshuPz/stow/pull/15) in [PriyanshuPz/stow](https://github.com/PriyanshuPz/stow)
+5. ℹ️ Assigned PR [#15](https://github.com/PriyanshuPz/stow/pull/15) in [PriyanshuPz/stow](https://github.com/PriyanshuPz/stow)
 <!--END_SECTION:activity-->
 
 #### GitHub Stats
