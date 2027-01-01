@@ -1,4 +1,3 @@
-
 name: Update README
 
 on:
@@ -20,32 +19,36 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
-      - name: Generate README
-        uses: PriyanshuPz/readme-gen@v1
+      - name: Generate README and widgets
+        uses: PriyanshuPz/readme-gen@v1.1.0
         with:
           token: ${{ secrets.MAT_TOKEN }}
           username: ${{ github.repository_owner }}
           template: TEMPLATE.md
           output: README.md
           scan-history: "true"
-          author-emails: ${{ secrets.AUTHOR_EMAILS }}
+          author-emails: ${{ env.AUTHOR_EMAILS }}
           workers: "8"
           cache-dir: ${{ runner.temp }}/readme-gen-cache
+          widgets-dir: assets/widgets
+          print-stats: "true"
 
       - name: Commit changes
         shell: bash
         run: |
+          set -euo pipefail
+
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add README.md
+          git add README.md assets/widgets/
 
           if git diff --cached --quiet; then
             echo "No changes"
             exit 0
           fi
 
-          git commit -m "chore: update profile README"
+          git commit -m "chore: update profile README and widgets"
           git push
