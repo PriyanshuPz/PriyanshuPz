@@ -4,7 +4,7 @@ I'm a computer science student and an independent developer. I like understandin
 
 I joined GitHub **{{ ACCOUNT_AGE }}** years ago. Since then, I've been exploring systems programming, developer tools, automation and open-source software.
 
-I run <a href="https://p8labs.in/"><img src="https://p8labs.in/logo.png" width="18" height="18" alt=""> <strong>P8labs</strong></a>, an independent initiative where I experiment with ideas, build products and develop software for real-world problems.
+I run <a href="https://p8labs.in/"><img src="https://p8labs.in/logo.png" width="16" height="16" align="absmiddle" alt=""> <strong>P8labs</strong></a>, an independent initiative where I experiment with ideas, build products and develop software for real-world problems.
 
 Most of what I build comes from problems I face myself or things I think could work better. I enjoy learning by building, breaking and figuring things out along the way.
 
