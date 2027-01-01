@@ -23,7 +23,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Generate README
-        uses: P8labs/readme-gen@v1
+        uses: PriyanshuPz/readme-gen@v1
         with:
           token: ${{ secrets.MAT_TOKEN }}
           username: ${{ github.repository_owner }}
