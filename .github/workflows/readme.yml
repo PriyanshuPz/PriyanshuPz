@@ -29,7 +29,7 @@ jobs:
           template: TEMPLATE.md
           output: README.md
           scan-history: "true"
-          author-emails: ${{ env.AUTHOR_EMAILS }}
+          author-emails: ${{ secrets.AUTHOR_EMAILS }}
           workers: "8"
           cache-dir: ${{ runner.temp }}/readme-gen-cache
           widgets-dir: assets/widgets
