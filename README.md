@@ -4,7 +4,7 @@ I joined GitHub **4** years ago. And like understanding how systems really work 
 
 I operates and maintain [**P8labs**](https://p8labs.in) and all it's products. It is a place where I make projects for real world problems and help businesses to by building custom solutions. If it sound relatable contact to join the mission!.
 
-Since then, I have pushed **3795** commits, opened **268** issues, submitted **391** pull requests, received **117** stars across **171** personal projects and contributed to **33** public repositories.
+Since then, I have pushed **3797** commits, opened **268** issues, submitted **391** pull requests, received **117** stars across **171** personal projects and contributed to **33** public repositories.
 
 #### :zap: Recent Activity
 
