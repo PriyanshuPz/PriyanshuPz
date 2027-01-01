@@ -1,0 +1,253 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+    width="495"
+    height="195"
+    viewBox="0 0 495 195"
+    role="img"
+    aria-labelledby="title">
+
+    <title id="title">GitHub statistics for PriyanshuPz</title>
+
+    <style>
+        text {
+            font-family: "Segoe UI", Ubuntu, Arial, sans-serif;
+        }
+
+        .header {
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 27px;
+            font-weight: 700;
+            fill: #fefefe;
+        }
+
+        .label {
+            font-size: 14px;
+            fill: #fefefe;
+        }
+
+        .muted {
+            font-size: 12px;
+            fill: #9e9e9e;
+        }
+
+        .number {
+            font-size: 28px;
+            font-weight: 700;
+            fill: #fefefe;
+        }
+
+        .icon {
+            fill: none;
+            stroke: #79ff97;
+            stroke-width: 1.5;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        .fade {
+            animation: fadein 0.5s ease both;
+        }
+
+        .pop {
+            animation: pop 0.6s ease both;
+            transform-box: fill-box;
+            transform-origin: center;
+        }
+
+        @keyframes fadein {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes pop {
+            0% {
+                opacity: 0;
+                transform: scale(0.2);
+            }
+            80% {
+                opacity: 1;
+                transform: scale(1.15);
+            }
+            100% {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .fade, .pop {
+                animation: none !important;
+            }
+        }
+    </style>
+
+    <rect
+        x="0.5"
+        y="0.5"
+        width="494"
+        height="194"
+        rx="4.5"
+        fill="#151515"
+        stroke="#333333"
+    />
+
+    
+        <text x="25" y="35"
+            class="header fade">Priyanshu Verma</text>
+        
+            <g transform="translate(25,55)">
+                <g class="fade"
+                    style="animation-delay:450ms">
+
+                    <g class="icon">
+                        <path d="M8 1l2.2 4.5 5 .7-3.6 3.5.8 5L8 12.3l-4.4 2.4.8-5L.8 6.2l5-.7L8 1Z"/>
+                    </g>
+
+                    <text
+                        x="25" y="13"
+                        font-size="14"
+                        font-weight="600"
+                        fill="#9e9e9e"
+                    >Total Stars:</text>
+
+                    <text
+                        x="180" y="13"
+                        font-size="14"
+                        font-weight="700"
+                        fill="#fefefe"
+                    >117</text>
+                </g>
+            </g>
+            
+            <g transform="translate(25,82)">
+                <g class="fade"
+                    style="animation-delay:600ms">
+
+                    <g class="icon">
+                        <path d="M0 8h4m8 0h4"/>
+       <circle cx="8" cy="8" r="4"/>
+                    </g>
+
+                    <text
+                        x="25" y="13"
+                        font-size="14"
+                        font-weight="600"
+                        fill="#9e9e9e"
+                    >Total Commits:</text>
+
+                    <text
+                        x="180" y="13"
+                        font-size="14"
+                        font-weight="700"
+                        fill="#fefefe"
+                    >3,807</text>
+                </g>
+            </g>
+            
+            <g transform="translate(25,109)">
+                <g class="fade"
+                    style="animation-delay:750ms">
+
+                    <g class="icon">
+                        <circle cx="4" cy="3" r="2"/>
+       <circle cx="4" cy="13" r="2"/>
+       <circle cx="12" cy="13" r="2"/>
+       <path d="M4 5v6M12 11V6a3 3 0 0 0-3-3H8
+                M10 1L8 3l2 2"/>
+                    </g>
+
+                    <text
+                        x="25" y="13"
+                        font-size="14"
+                        font-weight="600"
+                        fill="#9e9e9e"
+                    >Total PRs:</text>
+
+                    <text
+                        x="180" y="13"
+                        font-size="14"
+                        font-weight="700"
+                        fill="#fefefe"
+                    >391</text>
+                </g>
+            </g>
+            
+            <g transform="translate(25,136)">
+                <g class="fade"
+                    style="animation-delay:900ms">
+
+                    <g class="icon">
+                        <circle cx="8" cy="8" r="7"/>
+       <path d="M8 4v4"/>
+       <circle cx="8" cy="11.5" r=".5"/>
+                    </g>
+
+                    <text
+                        x="25" y="13"
+                        font-size="14"
+                        font-weight="600"
+                        fill="#9e9e9e"
+                    >Total Issues:</text>
+
+                    <text
+                        x="180" y="13"
+                        font-size="14"
+                        font-weight="700"
+                        fill="#fefefe"
+                    >268</text>
+                </g>
+            </g>
+            
+            <g transform="translate(25,163)">
+                <g class="fade"
+                    style="animation-delay:1050ms">
+
+                    <g class="icon">
+                        <path d="M4 1h10v12H4a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2Z
+                M2 11a2 2 0 0 1 2-2h10
+                M6 12v3l2-1 2 1v-3"/>
+                    </g>
+
+                    <text
+                        x="25" y="13"
+                        font-size="14"
+                        font-weight="600"
+                        fill="#9e9e9e"
+                    >Contributed to:</text>
+
+                    <text
+                        x="180" y="13"
+                        font-size="14"
+                        font-weight="700"
+                        fill="#fefefe"
+                    >32</text>
+                </g>
+            </g>
+            
+        <g transform="translate(378,105)">
+            <g class="fade"
+                style="animation-delay:1050ms">
+
+                <circle r="49"
+                    fill="none"
+                    stroke="#333333"
+                    stroke-width="2"/>
+
+                <g fill="none"
+                    stroke="#79ff97"
+                    stroke-width="4"
+                    stroke-linecap="round"
+                    stroke-linejoin="round">
+
+                    <path d="M-9 -26L-25 -10L-9 6"/>
+                    <path d="M9 -26L25 -10L9 6"/>
+                    <path d="M7 -33L-7 13"/>
+                </g>
+
+                <text y="31"
+                    text-anchor="middle"
+                    class="muted"
+                >GitHub activity</text>
+            </g>
+        </g>
+        
+</svg>

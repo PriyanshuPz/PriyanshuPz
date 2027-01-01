@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+    width="495"
+    height="195"
+    viewBox="0 0 495 195"
+    role="img"
+    aria-labelledby="title">
+
+    <title id="title">Contribution streak for PriyanshuPz</title>
+
+    <style>
+        text {
+            font-family: "Segoe UI", Ubuntu, Arial, sans-serif;
+        }
+
+        .header {
+            font-family: Georgia, "Times New Roman", serif;
+            font-size: 27px;
+            font-weight: 700;
+            fill: #fefefe;
+        }
+
+        .label {
+            font-size: 14px;
+            fill: #fefefe;
+        }
+
+        .muted {
+            font-size: 12px;
+            fill: #9e9e9e;
+        }
+
+        .number {
+            font-size: 28px;
+            font-weight: 700;
+            fill: #fefefe;
+        }
+
+        .icon {
+            fill: none;
+            stroke: #79ff97;
+            stroke-width: 1.5;
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        .fade {
+            animation: fadein 0.5s ease both;
+        }
+
+        .pop {
+            animation: pop 0.6s ease both;
+            transform-box: fill-box;
+            transform-origin: center;
+        }
+
+        @keyframes fadein {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes pop {
+            0% {
+                opacity: 0;
+                transform: scale(0.2);
+            }
+            80% {
+                opacity: 1;
+                transform: scale(1.15);
+            }
+            100% {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            .fade, .pop {
+                animation: none !important;
+            }
+        }
+    </style>
+
+    <rect
+        x="0.5"
+        y="0.5"
+        width="494"
+        height="194"
+        rx="4.5"
+        fill="#151515"
+        stroke="#333333"
+    />
+
+    
+        <defs>
+            <mask id="flame-mask">
+                <rect width="495" height="195" fill="white"/>
+                <ellipse cx="247.5" cy="32"
+                    rx="13" ry="18" fill="black"/>
+            </mask>
+        </defs>
+
+        <path d="M165 28V170 M330 28V170"
+            stroke="#333333"
+            stroke-width="1"/>
+
+        <!-- Total contributions -->
+        <g text-anchor="middle">
+
+            <text x="82.5" y="80"
+                class="number fade"
+                style="animation-delay:600ms"
+            >3,510</text>
+
+            <text x="82.5" y="116"
+                class="label fade"
+                style="animation-delay:700ms"
+            >Total Contributions</text>
+
+            <text x="82.5" y="146"
+                class="muted fade"
+                style="animation-delay:800ms"
+            >Aug 27, 2022 - Present</text>
+        </g>
+
+        <!-- Current streak -->
+        <g text-anchor="middle">
+
+            <circle cx="247.5" cy="71" r="40"
+                fill="none"
+                stroke="#fb8c00"
+                stroke-width="5"
+                mask="url(#flame-mask)"
+                class="fade"
+                style="animation-delay:400ms"/>
+
+            <g transform="translate(247.5,19.5)">
+                <g fill="#fb8c00"
+                    class="fade"
+                    style="animation-delay:600ms">
+                    <path d="M1.5.67C1.5.67 2.24 3.32 2.24 5.47
+        C2.24 7.53.89 9.2-1.17 9.2
+        C-3.23 9.2-4.79 7.53-4.79 5.47
+        L-4.76 5.11C-6.78 7.51-8 10.62-8 13.99
+        C-8 18.41-4.42 22 0 22
+        C4.42 22 8 18.41 8 13.99
+        C8 8.6 5.41 3.79 1.5.67Z
+        M-.29 19C-2.07 19-3.51 17.6-3.51 15.86
+        C-3.51 14.24-2.46 13.1-.7 12.74
+        C1.07 12.38 2.9 11.53 3.92 10.16
+        C4.31 11.45 4.51 12.81 4.51 14.2
+        C4.51 16.85 2.36 19-.29 19Z"
+        fill-rule="evenodd"/>
+                </g>
+            </g>
+
+            <text x="247.5" y="80"
+                class="number pop"
+            >5</text>
+
+            <text x="247.5" y="140"
+                font-size="14"
+                font-weight="700"
+                fill="#fb8c00"
+                class="fade"
+                style="animation-delay:900ms"
+            >Current Streak</text>
+
+            <text x="247.5" y="166"
+                class="muted fade"
+                style="animation-delay:900ms"
+            >Dec 28, 26 - Jan 1, 27</text>
+        </g>
+
+        <!-- Longest streak -->
+        <g text-anchor="middle">
+
+            <text x="412.5" y="80"
+                class="number fade"
+                style="animation-delay:1200ms"
+            >110</text>
+
+            <text x="412.5" y="116"
+                class="label fade"
+                style="animation-delay:1300ms"
+            >Longest Streak</text>
+
+            <text x="412.5" y="146"
+                class="muted fade"
+                style="animation-delay:1400ms"
+            >Jan 25 - May 14, 2026</text>
+        </g>
+        
+</svg>
